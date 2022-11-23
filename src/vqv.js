@@ -18,6 +18,22 @@
   Caso a função seja chamada sem nenhum parâmetro, o valor undefined deve ser retornado.
 */
 
-const vqv = () => {};
+const verifica = (name, age) => {
+  if (name === undefined && age === undefined) {
+    throw Error;
+  }
+};
+const vqv = (name, age) => {
+  try {
+    verifica(name, age);
+    let text = `Oi, meu nome é ${name}!\n`
+    + `Tenho ${age} anos,\n` 
+    + 'trabalho na Trybe e mando muito em programação!\n'
+    + '#VQV!';
+    return text;
+  } catch (erro) {
+    return erro.message;
+  }
+};
 
 module.exports = vqv;
