@@ -12,6 +12,32 @@
   primeiro commit
     */
 
-const average = () => {};
+const verifica = (array) => {
+  if (!array.length) { 
+    throw Error;
+  }
 
+  for (let i = 0; i < array.length; i += 1) {
+    if (typeof array[i] !== 'number') {
+      throw Error;
+    }
+  }
+};
+
+const average = (array) => {
+  try {
+  let soma = 0;
+  let media = 0;
+    verifica(array);
+    for (let i = 0; i < array.length; i += 1) {
+      soma += array[i];
+    }
+  media = soma / array.length;
+  media = Math.round(media);
+  return media;
+} catch (erro) {
+    console.log(erro.message);
+    return erro.message;
+  }
+};
 module.exports = average;
