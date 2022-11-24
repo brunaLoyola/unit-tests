@@ -14,21 +14,17 @@
     estudante.name // Retorna: 'Leandrão, o Lobo Solitário'
     estudante.feedback() // Retorna: 'Eita pessoa boa!'
 */
-
-const createStudent = (name) => {
-
-  let person = {};
-
-  person.name = name;
-  person.feedback = feedback;
-  console.log(person);
-
-  return person;
-};
-
 const feedback = () => {
   let text = 'Eita pessoa boa!';
   return text;
+};
+
+const createStudent = (name) => {
+  let person = { name: '' };
+  person.name = name;
+  person.feedback = feedback;
+  console.log(person);
+  return person;
 };
 
 module.exports = createStudent;
